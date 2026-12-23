@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="name">摸摸岛</string>
+    <string name="desc">在主屏幕的空白处顺着毛摸摸它。打开「摸摸岛」可以换宠物、调姿势和声音。</string>
+    <style name="IslandTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">#F6E2C8</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F6E2C8</item>
+        <item name="android:navigationBarColor">#442B1C</item>
+        <item name="android:colorAccent">#BE5219</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

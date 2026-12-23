@@ -1,0 +1,17 @@
+{
+  "id":"./",
+  "name":"摸摸岛",
+  "short_name":"摸摸岛",
+  "description":"轻轻摸摸它，歇一会儿。",
+  "lang":"zh-CN",
+  "start_url":"./",
+  "scope":"./",
+  "orientation":"any",
+  "background_color":"#f6e6cf",
+  "theme_color":"#f6e6cf",
+  "display":"standalone",
+  "icons":[
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}

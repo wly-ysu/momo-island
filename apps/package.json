@@ -1,0 +1,25 @@
+{
+  "name": "momo-island-desktop",
+  "version": "1.1.0",
+  "private": true,
+  "description": "摸摸岛 Windows 离线桌宠",
+  "scripts": {
+    "geometry": "node tools/geometry.cjs",
+    "pack": "node tools/pack.cjs",
+    "build": "pwsh -NoProfile -File tools/build.ps1",
+    "test": "pwsh -NoProfile -File tools/check.ps1",
+    "test:setup": "pwsh -NoProfile -File tools/installer-check.ps1",
+    "wall": "node tools/wall.cjs",
+    "test:wall": "node tools/wall-check.cjs",
+    "mesh": "node tools/mesh.cjs",
+    "android": "pwsh -NoProfile -File tools/android.ps1"
+  },
+  "devDependencies": {
+    "fflate": "0.8.2",
+    "mpg123-decoder": "1.0.3",
+    "sharp": "0.34.5"
+  },
+  "optionalDependencies": {
+    "onnxruntime-node": "1.22.0"
+  }
+}

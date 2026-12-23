@@ -1,0 +1,31 @@
+#pragma code_page(65001)
+#include <windows.h>
+1 ICON "paw.ico"
+1 VERSIONINFO
+ FILEVERSION 1,1,0,0
+ PRODUCTVERSION 1,1,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE 0x0L
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "080404B0"
+  BEGIN
+   VALUE "CompanyName", "摸摸岛"
+   VALUE "FileDescription", "摸摸岛桌宠"
+   VALUE "FileVersion", "1.1.0.0"
+   VALUE "InternalName", "MomoIsland"
+   VALUE "OriginalFilename", "MomoIsland.exe"
+   VALUE "ProductName", "摸摸岛桌宠"
+   VALUE "ProductVersion", "1.1.0.0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x804, 1200
+ END
+END
+#include "data.rc"

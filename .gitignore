@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+out/
+.android-local/
+.openai/
+.netlify/
+.env*
+*.p12
+*.jks
+*.pem
+*.key
+*.db
+*.sqlite*
+*.log
+.DS_Store
